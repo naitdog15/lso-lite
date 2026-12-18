@@ -1,0 +1,20 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "refmap": "legendarysurvivallite.refmap.json",
+  "package": "com.temog.legendarysurvivallite.mixin",
+  "plugin": "com.temog.legendarysurvivallite.mixin.LsoLiteMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BodyDamageCapabilityMixin",
+    "CommonForgeEventsMixin",
+    "WorldUtilMixin",
+    "TemperatureCapabilityMixin",
+    "BlockModifierMixin",
+    "SpreadPointMixin",
+    "TemperatureBlockListenerMixin",
+    "MissingTargetTestMixin",
+    "LevelChunkSectionMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}
